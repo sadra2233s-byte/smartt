@@ -1,8 +1,0 @@
-{
-  "name": "Smart Planner",
-  "description": "Smart Planner - AI Powered Tasks, Goals, Habits & Budget Manager",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
